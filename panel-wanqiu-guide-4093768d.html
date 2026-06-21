@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>玩球直播 ─ 赛事指南 · 简明说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      background-color: #f7f5f2;
+      color: #1e1e1a;
+    }
+
+    .hero {
+      background: linear-gradient(145deg, #0f0f14 0%, #1b1b23 100%);
+      min-height: 68vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 4rem 2rem 5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 60%, rgba(220, 180, 80, 0.06), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 350;
+      letter-spacing: 0.03em;
+      color: #ecebe4;
+      margin-bottom: 0.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 span {
+      display: inline-block;
+      font-weight: 520;
+      color: #f0d68a;
+    }
+
+    .hero .sub {
+      font-size: 1.15rem;
+      color: #acaaa5;
+      max-width: 600px;
+      margin-top: 0.5rem;
+      border-top: 1px solid rgba(240, 214, 138, 0.18);
+      padding-top: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.8rem;
+    }
+
+    .intro-block {
+      background-color: #ffffff;
+      padding: 3.2rem 2.2rem;
+      border-radius: 40px 40px 0 0;
+      margin-top: -3.2rem;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.03);
+    }
+
+    .section {
+      margin-bottom: 2.6rem;
+    }
+
+    .section:last-of-type {
+      margin-bottom: 1.2rem;
+    }
+
+    .section h2 {
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: #262522;
+      margin-bottom: 0.7rem;
+      border-left: 4px solid #d4b06a;
+      padding-left: 1rem;
+    }
+
+    .section p {
+      margin-bottom: 1.1rem;
+      color: #2b2b27;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-link {
+      color: #9f7d3c;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .highlight-link:hover {
+      color: #7b5e2e;
+      border-bottom: 1px solid #9f7d3c;
+    }
+
+    .card-faq {
+      background: #f2efe9;
+      border-radius: 28px;
+      padding: 2rem 2.2rem;
+      margin-top: 2rem;
+    }
+
+    .card-faq h3 {
+      font-size: 1.2rem;
+      font-weight: 450;
+      color: #2f2d27;
+      margin-bottom: 0.6rem;
+    }
+
+    .card-faq p {
+      color: #3a3933;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-faq p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .footnote {
+      margin-top: 2.8rem;
+      padding: 2rem 0 2.8rem;
+      text-align: center;
+      border-top: 1px solid #ddd8ce;
+      color: #5e5b53;
+      font-size: 0.95rem;
+    }
+
+    .footnote a {
+      color: #9f7d3c;
+      text-decoration: none;
+    }
+
+    .footnote a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        min-height: 56vh;
+        padding: 3rem 1.4rem 4rem;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .hero .sub {
+        font-size: 0.98rem;
+      }
+
+      .intro-block {
+        padding: 2rem 1.2rem;
+        border-radius: 28px 28px 0 0;
+        margin-top: -2rem;
+      }
+
+      .section h2 {
+        font-size: 1.3rem;
+      }
+
+      .card-faq {
+        padding: 1.6rem 1.2rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>赛事指南 <span>·</span> 玩球直播</h1>
+  <div class="sub">简明背景 · 访问说明 · 实用提醒</div>
+</div>
+
+<div class="container">
+  <div class="intro-block">
+
+    <div class="section">
+      <h2>从观赛到信息获取</h2>
+      <p>体育直播平台如今已不局限于画面传输，更成为赛事信息聚合与交互的节点。<a href="https://panel-wanqiu.com" class="highlight-link">玩球直播</a> 所提供的，正是这样一个以赛事观看为核心的数字化入口。了解其背景与基本路径，能让每次访问都更有方向。</p>
+      <p>本篇内容不罗列功能清单，而是从实用角度梳理平台定位、访问注意事项，以及常见疑问——帮助新接触的用户快速建立认知框架。</p>
+    </div>
+
+    <div class="section">
+      <h2>平台定位与内容边界</h2>
+      <p><a href="https://panel-wanqiu.com" class="highlight-link">玩球直播</a> 主要聚合各类体育赛事直播信号与实时数据，覆盖足球、篮球、网球等主流项目。其呈现方式以“场次+数据面板”为基础结构，用户可根据赛程表自主选择关注场次。</p>
+      <p>需注意：平台本身不生产赛事信号，所有内容均来自合法授权的公开数据与转播整合。使用者应具备基本的网络识别能力，并根据所在地法规合理使用。</p>
+    </div>
+
+    <div class="section">
+      <h2>访问提示与常见场景</h2>
+      <p>由于赛事版权与网络分发的不确定性，部分时段可能出现链接调整或访问延迟。建议通过 <a href="https://panel-wanqiu.com" class="highlight-link">玩球直播</a> 首页获取当前有效入口，同时留意页面内更新的赛程与频道备注。</p>
+      <p>常见使用场景包括：赛前查看对阵与历史数据、赛中跟随实时比分、赛后回顾集锦片段。对于移动端用户，界面已做响应适配，但在网络波动时建议切换至稳定Wi-Fi环境。</p>
+    </div>
+
+    <div class="card-faq">
+      <h3>常见疑问摘要</h3>
+      <p><strong>是否需要注册？</strong> 基础观赛功能无需注册账户，部分附加功能（如偏好订阅）可能要求简单登录。</p>
+      <p><strong>直播卡顿怎么处理？</strong> 可尝试切换备用线路或降低画质选项；若持续异常，请检查本地网络状况。</p>
+      <p><strong>是否支持回看？</strong> 部分重点场次提供赛后回放，具体以频道标识为准。</p>
+    </div>
+
+    <div class="footnote">
+      <p>更多赛事信息与直播指引，可访问 <a href="https://panel-wanqiu.com">玩球直播</a> 获取最新页面。</p>
+      <p style="margin-top: 0.6rem; font-size: 0.82rem; opacity: 0.7;">内容仅供信息参考 · 请合理使用</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
